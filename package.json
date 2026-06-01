@@ -1,0 +1,20 @@
+{
+  "name": "stressmechanism",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["stress", "mental-health", "coping"],
+  "author": "",
+  "license": "ISC",
+  "description": "MindEase - A comprehensive guide to understanding stress and coping mechanisms",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "vite": "^6.4.3"
+  }
+}
